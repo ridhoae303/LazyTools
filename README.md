@@ -213,4 +213,8 @@ log.fe("Long error message...");
 
 That's pretty much it. Add the classes, drop your data archives into `assets`, pick your startup flow, and you're set.
 
+## License
+
+See [LICENSE](LICENSE) for license details.
+
 Created by ridhoae303.
