@@ -1,1 +1,24 @@
-What are you doing here? Did you see my commit history?
+<!-- Add this permission directly under the <manifest> element. -->
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+<!-- Add the following Activity and metadata directly under <application>. -->
+<activity
+    android:name="com.urara.inject.patch"
+    android:exported="true"
+    android:hardwareAccelerated="true"
+    android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
+
+<meta-data
+    android:name="ReleaseDataNextActivityClassName"
+    android:value="com.example.app.MainActivity" />
+
+<!--
+    Replace com.example.app.MainActivity with the fully qualified class name
+    of the Activity that should open after the setup flow completes.
+    The target Activity must belong to this app and be declared in its manifest.
+-->
